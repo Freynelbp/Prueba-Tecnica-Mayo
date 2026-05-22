@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaTecnicaAPI", "PruebaTecnicaBack\PruebaTecnicaAPI.csproj", "{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}"
+	ProjectSection(ProjectDependencies) = postProject
+		{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9} = {AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}
+		{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983} = {CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaTecnicaBack.Application", "PruebaTecnicaBack.Application\PruebaTecnicaBack.Application.csproj", "{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaTecnicaBack.Infrastructure", "PruebaTecnicaBack.Infrastructure\PruebaTecnicaBack.Infrastructure.csproj", "{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "PruebaTecnicaFront", "PruebaTecnicaFront\", "{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8.1"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_58749"
+		Debug.AspNetCompiler.PhysicalPath = "PruebaTecnicaFront\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_58749\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_58749"
+		Release.AspNetCompiler.PhysicalPath = "PruebaTecnicaFront\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_58749\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "58749"
+		SlnRelativePath = "PruebaTecnicaFront\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77E7C1FC-8B25-46FC-9314-2486B2806F82}
+	EndGlobalSection
+EndGlobal

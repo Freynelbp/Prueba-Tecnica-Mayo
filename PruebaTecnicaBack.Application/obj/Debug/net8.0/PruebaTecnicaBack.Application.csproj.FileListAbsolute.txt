@@ -1,0 +1,14 @@
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\bin\Debug\net8.0\PruebaTecnicaBack.Application.deps.json
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\bin\Debug\net8.0\PruebaTecnicaBack.Application.runtimeconfig.json
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\bin\Debug\net8.0\PruebaTecnicaBack.Application.dll
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\bin\Debug\net8.0\PruebaTecnicaBack.Application.pdb
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.csproj.AssemblyReference.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.AssemblyInfoInputs.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.AssemblyInfo.cs
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.csproj.CoreCompileInputs.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.dll
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\refint\PruebaTecnicaBack.Application.dll
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.pdb
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\PruebaTecnicaBack.Application.genruntimeconfig.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Application\obj\Debug\net8.0\ref\PruebaTecnicaBack.Application.dll

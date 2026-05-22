@@ -1,0 +1,17 @@
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\bin\Debug\net8.0\PruebaTecnicaBack.Infrastructure.deps.json
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\bin\Debug\net8.0\PruebaTecnicaBack.Infrastructure.runtimeconfig.json
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\bin\Debug\net8.0\PruebaTecnicaBack.Infrastructure.dll
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\bin\Debug\net8.0\PruebaTecnicaBack.Infrastructure.pdb
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\bin\Debug\net8.0\PruebaTecnicaBack.Application.dll
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\bin\Debug\net8.0\PruebaTecnicaBack.Application.pdb
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.csproj.AssemblyReference.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.AssemblyInfoInputs.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.AssemblyInfo.cs
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.csproj.CoreCompileInputs.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTe.DA801B95.Up2Date
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.dll
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\refint\PruebaTecnicaBack.Infrastructure.dll
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.pdb
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\PruebaTecnicaBack.Infrastructure.genruntimeconfig.cache
+F:\Freynel\Programacion\PruebaTecnicaBack\PruebaTecnicaBack.Infrastructure\obj\Debug\net8.0\ref\PruebaTecnicaBack.Infrastructure.dll

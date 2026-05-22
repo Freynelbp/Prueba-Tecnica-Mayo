@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaAPI.csproj|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicaback\\controller\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaAPI.csproj|solutionrelative:pruebatecnicaback\\controller\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaAPI.csproj|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicaback\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaAPI.csproj|solutionrelative:pruebatecnicaback\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}|F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicafront\\src\\components\\reservas.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}|F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront|solutionrelative:pruebatecnicafront\\src\\components\\reservas.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}|F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicafront\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28627C59-792B-E0FB-D60F-0EA9BA9FF2DC}|F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront|solutionrelative:pruebatecnicafront\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}|PruebaTecnicaBack.Application\\PruebaTecnicaBack.Application.csproj|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicaback.application\\dto\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFFE0AB4-8D15-4332-803A-0A4DA7CF9DD9}|PruebaTecnicaBack.Application\\PruebaTecnicaBack.Application.csproj|solutionrelative:pruebatecnicaback.application\\dto\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaBack.csproj|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicaback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaBack.csproj|solutionrelative:pruebatecnicaback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaAPI.csproj|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicaback\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{41E5BFAE-D593-45FD-9A4A-6E1A9A445DA3}|PruebaTecnicaBack\\PruebaTecnicaAPI.csproj|solutionrelative:pruebatecnicaback\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}|PruebaTecnicaBack.Infrastructure\\PruebaTecnicaBack.Infrastructure.csproj|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicaback.infrastructure\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}|PruebaTecnicaBack.Infrastructure\\PruebaTecnicaBack.Infrastructure.csproj|solutionrelative:pruebatecnicaback.infrastructure\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}|PruebaTecnicaBack.Infrastructure\\PruebaTecnicaBack.Infrastructure.csproj|f:\\freynel\\programacion\\pruebatecnicaback\\pruebatecnicaback.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA6053B-E1C0-406A-A9A8-4A1CBB8FB983}|PruebaTecnicaBack.Infrastructure\\PruebaTecnicaBack.Infrastructure.csproj|solutionrelative:pruebatecnicaback.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\Controller\\AuthController.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaBack\\Controller\\AuthController.cs",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\Controller\\AuthController.cs",
+              "RelativeToolTip": "PruebaTecnicaBack\\Controller\\AuthController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:44:39.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReservationDto.cs",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack.Application\\DTO\\ReservationDto.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaBack.Application\\DTO\\ReservationDto.cs",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack.Application\\DTO\\ReservationDto.cs",
+              "RelativeToolTip": "PruebaTecnicaBack.Application\\DTO\\ReservationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:35:40.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\Controller\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaBack\\Controller\\ReservationsController.cs",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\Controller\\ReservationsController.cs",
+              "RelativeToolTip": "PruebaTecnicaBack\\Controller\\ReservationsController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAASwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:06:53.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.vue",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront\\src\\App.vue",
+              "RelativeDocumentMoniker": "PruebaTecnicaFront\\src\\App.vue",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront\\src\\App.vue",
+              "RelativeToolTip": "PruebaTecnicaFront\\src\\App.vue",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAFAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-05-20T19:33:50.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reservas.vue",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront\\src\\components\\Reservas.vue",
+              "RelativeDocumentMoniker": "PruebaTecnicaFront\\src\\components\\Reservas.vue",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaFront\\src\\components\\Reservas.vue",
+              "RelativeToolTip": "PruebaTecnicaFront\\src\\components\\Reservas.vue",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAswL4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-05-20T19:31:38.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\appsettings.json",
+              "RelativeDocumentMoniker": "PruebaTecnicaBack\\appsettings.json",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\appsettings.json",
+              "RelativeToolTip": "PruebaTecnicaBack\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-20T19:10:34.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\Program.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaBack\\Program.cs",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack\\Program.cs",
+              "RelativeToolTip": "PruebaTecnicaBack\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAEwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:03:01.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaBack.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "RelativeToolTip": "PruebaTecnicaBack.Infrastructure\\Repositories\\ReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:18:54.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PruebaTecnicaBack.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "F:\\Freynel\\Programacion\\PruebaTecnicaBack\\PruebaTecnicaBack.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PruebaTecnicaBack.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:18:42.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
